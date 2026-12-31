@@ -1,6 +1,6 @@
 // Generate GitHub's native reading view from the same data as the offline book.
-const site = 'https://galuome.github.io/studio-playbook/'
-const issues = 'https://github.com/galuome/studio-playbook/issues'
+const site = 'https://galuome.github.io/galuome-design-playbook/'
+const issues = 'https://github.com/galuome/galuome-design-playbook/issues'
 
 const escape = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const text = s => escape(s).replace(/([\\|*_\x60\[\]~])/g, '\\$1')

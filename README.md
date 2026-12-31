@@ -2,9 +2,9 @@
 
 # 远山工作室 · 游戏设计与开发手册
 
-**[从头读](#c1)　·　[按章节读](#contents)　·　[网页版](https://galuome.github.io/studio-playbook/)　·　[下载可编辑 HTML](https://galuome.github.io/studio-playbook/#download)　·　[修订记录](CHANGELOG.md)**
+**[从头读](#c1)　·　[按章节读](#contents)　·　[网页版](https://galuome.github.io/galuome-design-playbook/)　·　[下载可编辑 HTML](https://galuome.github.io/galuome-design-playbook/#download)　·　[修订记录](CHANGELOG.md)**
 
-[![远山工作室游戏设计与开发手册 封面](assets/cover.jpg)](https://galuome.github.io/studio-playbook/)
+[![远山工作室游戏设计与开发手册 封面](assets/cover.jpg)](https://galuome.github.io/galuome-design-playbook/)
 
 **V4.5　/　10 章　/　44 节**　　从玩家的感受出发，以玩法和创意为先。让规则值得信赖，让选择具有意义，给每位玩家留下探索和表达的自由。
 
@@ -45,7 +45,7 @@
 | **[09 验证与发布](#c9)** | [试玩与评审](#c9-1) · [测试与修复](#c9-2) · [发布条件](#c9-3) · [授权与变更](#c9-4) |
 | **[10 运营与维护](#c10)** | [持续参与与目标](#c10-1) · [经济与商业化](#c10-2) · [数据与隐私](#c10-3) · [更新与沟通](#c10-4) · [规范的演进](#c10-5) |
 
-[如何在本地编辑](#local-copy)　·　[提出修订建议](https://github.com/galuome/studio-playbook/issues/new?template=practice.md)　·　[参与修订](CONTRIBUTING.md)
+[如何在本地编辑](#local-copy)　·　[提出修订建议](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md)　·　[参与修订](CONTRIBUTING.md)
 
 <a name="c1"></a>
 
@@ -93,7 +93,7 @@
 
 当原则之间发生冲突，记录优先保护的体验、主动接受的代价和重新评估的条件。团队应当能够解释一项决定，也能在证据变化后修正它。
 
-[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/studio-playbook/#c1)　·　[讨论本章](https://github.com/galuome/studio-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E8%AE%BE%E8%AE%A1%E7%90%86%E5%BF%B5%E4%B8%8E%E9%80%82%E7%94%A8%E8%8C%83%E5%9B%B4%5D%20)　·　[下一章 · 四项品质标准 →](#c2)
+[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/galuome-design-playbook/#c1)　·　[讨论本章](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E8%AE%BE%E8%AE%A1%E7%90%86%E5%BF%B5%E4%B8%8E%E9%80%82%E7%94%A8%E8%8C%83%E5%9B%B4%5D%20)　·　[下一章 · 四项品质标准 →](#c2)
 
 <a name="c2"></a>
 
@@ -141,7 +141,7 @@
 
 评审时关注玩家如何描述自己的经历、如何理解其中的变化，以及作品结束时最初的情感期待是否得到回应。
 
-[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/studio-playbook/#c2)　·　[讨论本章](https://github.com/galuome/studio-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E5%9B%9B%E9%A1%B9%E5%93%81%E8%B4%A8%E6%A0%87%E5%87%86%5D%20)　·　[下一章 · 产品与立项 →](#c3)
+[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/galuome-design-playbook/#c2)　·　[讨论本章](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E5%9B%9B%E9%A1%B9%E5%93%81%E8%B4%A8%E6%A0%87%E5%87%86%5D%20)　·　[下一章 · 产品与立项 →](#c3)
 
 <a name="c3"></a>
 
@@ -181,7 +181,7 @@
 
 每次评审都记录已经确认的结论、仍然存在的风险和下一步决定。只有当新增投入能够改善目标体验或消除关键风险时，才扩大范围。
 
-[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/studio-playbook/#c3)　·　[讨论本章](https://github.com/galuome/studio-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E4%BA%A7%E5%93%81%E4%B8%8E%E7%AB%8B%E9%A1%B9%5D%20)　·　[下一章 · 玩法与内容设计 →](#c4)
+[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/galuome-design-playbook/#c3)　·　[讨论本章](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E4%BA%A7%E5%93%81%E4%B8%8E%E7%AB%8B%E9%A1%B9%5D%20)　·　[下一章 · 玩法与内容设计 →](#c4)
 
 <a name="c4"></a>
 
@@ -231,7 +231,7 @@
 
 尊重已经掌握的内容，降低再次尝试的准备成本。作品也可以在一次完整体验后自然结束。
 
-[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/studio-playbook/#c4)　·　[讨论本章](https://github.com/galuome/studio-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E7%8E%A9%E6%B3%95%E4%B8%8E%E5%86%85%E5%AE%B9%E8%AE%BE%E8%AE%A1%5D%20)　·　[下一章 · 角色、系统与叙事 →](#c5)
+[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/galuome-design-playbook/#c4)　·　[讨论本章](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E7%8E%A9%E6%B3%95%E4%B8%8E%E5%86%85%E5%AE%B9%E8%AE%BE%E8%AE%A1%5D%20)　·　[下一章 · 角色、系统与叙事 →](#c5)
 
 <a name="c5"></a>
 
@@ -275,7 +275,7 @@
 
 保持世界规则、人物动机与事件因果的一致性。系列作品要区分共同设定和各自的叙事范围，保证每部作品都能独立成立。
 
-[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/studio-playbook/#c5)　·　[讨论本章](https://github.com/galuome/studio-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E8%A7%92%E8%89%B2%E3%80%81%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%8F%99%E4%BA%8B%5D%20)　·　[下一章 · 交互与内容表达 →](#c6)
+[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/galuome-design-playbook/#c5)　·　[讨论本章](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E8%A7%92%E8%89%B2%E3%80%81%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%8F%99%E4%BA%8B%5D%20)　·　[下一章 · 交互与内容表达 →](#c6)
 
 <a name="c6"></a>
 
@@ -323,7 +323,7 @@
 
 在目标设备和支持的输入方式上验证完整流程。允许玩家调整影响舒适度和可读性的设置，尊重并保留个人偏好。
 
-[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/studio-playbook/#c6)　·　[讨论本章](https://github.com/galuome/studio-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E4%BA%A4%E4%BA%92%E4%B8%8E%E5%86%85%E5%AE%B9%E8%A1%A8%E8%BE%BE%5D%20)　·　[下一章 · 视听与制作 →](#c7)
+[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/galuome-design-playbook/#c6)　·　[讨论本章](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E4%BA%A4%E4%BA%92%E4%B8%8E%E5%86%85%E5%AE%B9%E8%A1%A8%E8%BE%BE%5D%20)　·　[下一章 · 视听与制作 →](#c7)
 
 <a name="c7"></a>
 
@@ -371,7 +371,7 @@
 
 在作品运行环境中检验最终表现。替换资产时一并检查视觉与听觉的一致性、交互时序和资源消耗。
 
-[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/studio-playbook/#c7)　·　[讨论本章](https://github.com/galuome/studio-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E8%A7%86%E5%90%AC%E4%B8%8E%E5%88%B6%E4%BD%9C%5D%20)　·　[下一章 · 开发与协作 →](#c8)
+[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/galuome-design-playbook/#c7)　·　[讨论本章](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E8%A7%86%E5%90%AC%E4%B8%8E%E5%88%B6%E4%BD%9C%5D%20)　·　[下一章 · 开发与协作 →](#c8)
 
 <a name="c8"></a>
 
@@ -419,7 +419,7 @@
 
 由对成果负责的人复核准确性、原创性、授权范围、风格和实际效果。工具生成的成果遵守与其他交付物相同的质量和发布要求。
 
-[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/studio-playbook/#c8)　·　[讨论本章](https://github.com/galuome/studio-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E5%BC%80%E5%8F%91%E4%B8%8E%E5%8D%8F%E4%BD%9C%5D%20)　·　[下一章 · 验证与发布 →](#c9)
+[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/galuome-design-playbook/#c8)　·　[讨论本章](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E5%BC%80%E5%8F%91%E4%B8%8E%E5%8D%8F%E4%BD%9C%5D%20)　·　[下一章 · 验证与发布 →](#c9)
 
 <a name="c9"></a>
 
@@ -461,7 +461,7 @@
 
 保留版本记录和可恢复的交付物。出现重大故障时，先控制影响并保护玩家数据与权益，再完成修复、验证和必要说明。
 
-[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/studio-playbook/#c9)　·　[讨论本章](https://github.com/galuome/studio-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E9%AA%8C%E8%AF%81%E4%B8%8E%E5%8F%91%E5%B8%83%5D%20)　·　[下一章 · 运营与维护 →](#c10)
+[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/galuome-design-playbook/#c9)　·　[讨论本章](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E9%AA%8C%E8%AF%81%E4%B8%8E%E5%8F%91%E5%B8%83%5D%20)　·　[下一章 · 运营与维护 →](#c10)
 
 <a name="c10"></a>
 
@@ -511,19 +511,19 @@
 
 每次修订都应说明原有判断的局限、新原则的适用条件和验证方法。合并重复条款，保留重要分歧与修订依据，让后续创作者能够理解规范为何改变。
 
-[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/studio-playbook/#c10)　·　[讨论本章](https://github.com/galuome/studio-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E8%BF%90%E8%90%A5%E4%B8%8E%E7%BB%B4%E6%8A%A4%5D%20)
+[↑ 目录](#contents)　·　[网页版本章](https://galuome.github.io/galuome-design-playbook/#c10)　·　[讨论本章](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md&title=%5BV4.5%20%C2%B7%20%E8%BF%90%E8%90%A5%E4%B8%8E%E7%BB%B4%E6%8A%A4%5D%20)
 
 <a name="local-copy"></a>
 
 ## 阅读与本地编辑
 
-GitHub 首页提供完整文字版。[网页版](https://galuome.github.io/studio-playbook/) 支持章节导航和全文搜索，点击小节编号可以定位到对应内容。
+GitHub 首页提供完整文字版。[网页版](https://galuome.github.io/galuome-design-playbook/) 支持章节导航和全文搜索，点击小节编号可以定位到对应内容。
 
-[下载 HTML](https://galuome.github.io/studio-playbook/#download) 后，用本地浏览器打开文件即可编辑工作室信息、章节和正文，也可以离线阅读。若浏览器不支持直接写回原文件，请保留保存时下载的新副本。本地修改不会自动上传。
+[下载 HTML](https://galuome.github.io/galuome-design-playbook/#download) 后，用本地浏览器打开文件即可编辑工作室信息、章节和正文，也可以离线阅读。若浏览器不支持直接写回原文件，请保留保存时下载的新副本。本地修改不会自动上传。
 
 ## 参与修订
 
-欢迎在 [Issues](https://github.com/galuome/studio-playbook/issues) 讨论规范的表述、依据与适用范围。请注明对应章节、你认为需要重新考虑的判断和建议的修改方向。
+欢迎在 [Issues](https://github.com/galuome/galuome-design-playbook/issues) 讨论规范的表述、依据与适用范围。请注明对应章节、你认为需要重新考虑的判断和建议的修改方向。
 
 [修订说明](CONTRIBUTING.md) 记录了我们判断一项意见能否成为通用原则的方法。
 
