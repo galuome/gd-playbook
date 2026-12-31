@@ -10,11 +10,12 @@ new Function(script)
 const validate=new Function(script.slice(script.indexOf('function validate('),script.indexOf('function portable('))+'\nreturn validate')()
 assert.equal(validate(book),null,'手册数据格式错误')
 const parts={
+ TITLE:(book.title+' · '+book.brand).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'),
  CSS:read('src/style.css').replace('{{PORTRAIT}}',portrait),
  BOOK:JSON.stringify(book).replace(/</g,'\\u003c').replace(/>/g,'\\u003e'),
  SCRIPT:script
 }
-const html=read('src/page.html').replace(/\{\{(CSS|BOOK|SCRIPT)\}\}/g,(_,name)=>parts[name])
+const html=read('src/page.html').replace(/\{\{(TITLE|CSS|BOOK|SCRIPT)\}\}/g,(_,name)=>parts[name])
 assert.equal((html.match(/<\/script>/gi)||[]).length,2)
 assert(!html.includes('/api/book')&&!html.includes('data-hosted')&&!html.includes('appgprj_'))
 assert(html.includes("readOnly=location.protocol!=='file:'"))

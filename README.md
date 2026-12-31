@@ -1,8 +1,8 @@
-# 游戏设计与开发手册 · Studio Playbook
+# 远山工作室 · 游戏设计与开发手册
 
 **[在线阅读](https://galuome.github.io/studio-playbook/)　·　[下载可编辑的 HTML](https://galuome.github.io/studio-playbook/#download)　·　[提建议或聊聊你的实践](https://github.com/galuome/studio-playbook/issues/new)**
 
-[![游戏设计与开发手册首页，点击在线阅读](assets/cover.jpg)](https://galuome.github.io/studio-playbook/)
+[![远山工作室游戏设计与开发手册首页，点击在线阅读](assets/cover.jpg)](https://galuome.github.io/studio-playbook/)
 
 我希望玩家第一次玩我的小游戏就能轻松上手，哪怕已经通关好几次，再玩时也能有新的发现。
 
