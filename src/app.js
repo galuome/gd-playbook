@@ -49,16 +49,12 @@ function tree(el,depth=0){
 }
 tags.push('span')
 function prose(c,j){return richText(c.rich?.[j])||c.list[j].slice(1).map(p=>'<p>'+esc(p)+'</p>').join('')}
-function readingProse(c,j){
- // Keep the editable paragraphs as plain text, including the exercise label.
- return prose(c,j).replace(/<p>过河练习｜/g,'<p class="river"><strong>过河练习</strong>')
-}
 function read(i){
  let c=data.ch[i],h='#c'+(i+1)
  let left='<aside class="rail"><label>手册目录</label>'+cmd('new','新增章节','plus','btn add')+data.ch.map((x,j)=>'<a class="'+(j===i?'sel':'')+'" href="#c'+(j+1)+'"><span>'+nn(j+1)+'</span>'+esc(x.name)+'</a>').join('')+'<a href="#index">全部章节</a></aside>'
  let right='<aside class="rail right"><label>本章内容</label>'+c.list.map((l,j)=>'<a href="'+h+'-'+(j+1)+'">'+esc(l[0])+'</a>').join('')+'</aside>'
  let top='<div id="chapter"><div class="row chbar"><div class="idx">'+nn(i+1)+(c.en?'　/　'+esc(c.en):'')+'</div>'+cmd('new','新增章节','plus','flat mobileadd')+cmd('chapter','编辑章节','edit','flat')+'<a href="#index" class="mobile quiet">全部章节</a></div><h1>'+esc(c.name)+'</h1><p class="lead">'+esc(c.intro)+'</p></div>'
- let notes=c.list.map(([t],j)=>'<section id="s'+(j+1)+'"><div class="sectionbar"><h2><a class="no" href="'+h+'-'+(j+1)+'">'+(i+1)+'.'+(j+1)+'</a>'+esc(t)+'</h2>'+cmd('body:'+j,'编辑正文','edit','flat')+'</div><div class="prose">'+readingProse(c,j)+'</div></section>').join('')
+ let notes=c.list.map(([t],j)=>'<section id="s'+(j+1)+'"><div class="sectionbar"><h2><a class="no" href="'+h+'-'+(j+1)+'">'+(i+1)+'.'+(j+1)+'</a>'+esc(t)+'</h2>'+cmd('body:'+j,'编辑正文','edit','flat')+'</div><div class="prose">'+prose(c,j)+'</div></section>').join('')
  let next='<div class="next row spread">'+[i-1,i+1].map((k,j)=>'<a style="text-align:'+(j?'right':'left')+'" href="'+(data.ch[k]?'#c'+(k+1):'#index')+'"><small>'+(j?'下一章':'上一章')+'</small>'+esc(data.ch[k]?.name||'手册目录')+'</a>').join('')+'</div>'
  return '<div class="read">'+left+'<article>'+top+notes+(readOnly?'':'<div class="addrow">'+cmd('newsec','新增小节','plus','btn add')+'</div>')+next+'</article>'+right+'</div>'
 }

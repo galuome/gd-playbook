@@ -18,8 +18,8 @@ for (const [i,chapter] of book.ch.entries()) {
     assert(block.includes('### '+(i+1)+'.'+(j+1)+' '), id)
     if (chapter.rich?.[j]) continue
     for (const line of section.slice(1)) {
-      const plain = block.replaceAll('> **过河练习**　','过河练习｜')
-        .replace(/\\([\\|*_\x60\[\]~#+.\-)])/g,'$1').replace(/\n> /g,'\n')
+      const plain = block
+        .replace(/\\([\\|*_\x60\[\]~#+.\-)])/g,'$1')
         .replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&amp;','&')
       assert(plain.includes(line), '正文可能遗漏段落 '+id)
     }
