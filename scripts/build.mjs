@@ -1,3 +1,4 @@
+import {renderReadme} from './readme.mjs'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {fileURLToPath} from 'node:url'
@@ -21,9 +22,23 @@ assert(!html.includes('/api/book')&&!html.includes('data-hosted')&&!html.include
 assert(html.includes("readOnly=location.protocol!=='file:'"))
 assert(html.includes('if(readOnly)throw Error'))
 assert.deepEqual(JSON.parse(html.match(/<script id="data" type="application\/json">([\s\S]*?)<\/script>/)[1]),book)
-if(process.argv.includes('--check')){
- assert.equal(read('index.html')===html,true,'请先运行 npm run build 以同步 index.html')
-}else{
- fs.writeFileSync('index.html',html)
+const markdown = renderReadme(book, read('src/foreword.md'), read('src/afterword.md'))
+const anchors = [...markdown.matchAll(/<a name="([^"]+)"><\/a>/g)].map(m=>m[1])
+const targets = new Set(anchors)
+assert.equal(targets.size,anchors.length,'目录锚点不可重复')
+for (const [,id] of markdown.matchAll(/\]\(#([^)]+)\)/g)) assert(targets.has(id),'失效的目录跳转 '+id)
+for (const [i,chapter] of book.ch.entries()) {
+  const id = 'c'+(i+1)
+  assert(targets.has(id) && markdown.includes('](#'+id+')'))
+  chapter.list.forEach((_,j)=>{
+    const key=id+'-'+(j+1)
+    assert(targets.has(key) && markdown.includes('](#'+key+')'),'缺少小节 '+key)
+  })
+}
+for (const file of ['CHANGELOG.md','CONTRIBUTING.md','assets/cover.jpg','.github/ISSUE_TEMPLATE/practice.md']) assert(fs.existsSync(file),file)
+for (const [file,output] of [['README.md',markdown],['index.html',html]]) {
+  if (process.argv.includes('--check')) {
+    assert.equal(read(file)===output,true,'请运行 npm run build 同步 '+file)
+  } else fs.writeFileSync(file,output)
 }
 console.log(book.title,book.ver,book.ch.length+' 章',book.ch.reduce((s,c)=>s+c.list.length,0)+' 节')

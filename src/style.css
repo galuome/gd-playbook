@@ -82,3 +82,5 @@ body:not(.nomotion) header [data-act=download]:hover svg{animation:take .65s eas
 
 .gitlink{font:600 14px var(--mono);padding:10px 6px}.gitlink:hover{color:var(--red)}@media(max-width:740px){.gitlink{display:none}}footer .row{flex-wrap:wrap}
 @media(max-width:380px){header .actions .btn.hot svg{display:none}header .actions .btn{font-size:12px;padding:0 7px}header .actions{gap:3px}header .find{padding:2px}header .logo{flex-shrink:0}header .actions .icon{min-width:26px}}
+
+.prose p.river{border-left:3px solid var(--red);padding:15px 20px 16px;margin:22px 0 10px;background:var(--panel);font-size:16px}.prose p.river strong{display:block;font-size:14px;color:var(--red);letter-spacing:.08em;margin:0 0 6px}

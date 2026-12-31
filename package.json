@@ -1,6 +1,6 @@
 {
   "name": "studio-playbook",
-  "version": "4.3.0",
+  "version": "4.4.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -8,7 +8,7 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node scripts/build.mjs --check",
+    "test": "node scripts/build.mjs --check && node scripts/check-readme.mjs",
     "import": "node scripts/import.mjs"
   }
 }
