@@ -1,6 +1,6 @@
 # 参与修订
 
-这份规范关注能够跨项目使用的设计原则、判断依据和工作方法。欢迎在 [Issues 提出修订建议](https://github.com/galuome/galuome-design-playbook/issues/new?template=practice.md)，也可以直接提交文本修订。
+这份规范关注能够跨项目使用的设计原则、判断依据和工作方法。欢迎在 [Issues 提出修订建议](https://github.com/galuome/gd-playbook/issues/new?template=practice.md)，也可以直接提交文本修订。
 
 ## 判断一项建议是否适合进入正文
 

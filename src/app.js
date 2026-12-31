@@ -32,7 +32,7 @@ function portable(data){
 let json=JSON.stringify(data).replace(/</g,'\\u003c').replace(/>/g,'\\u003e');
 return '<!DOCTYPE html>\n<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(data.title+' · '+data.brand)+'</title><style>'+style+'</style></head><body><header></header><main></main><footer></footer><dialog id="box"></dialog><div id="msg" role="status" hidden></div><script id="data" type="application/json">'+json+'<\/script><script>'+script+'<\/script></body></html>'}
 let data=source,idx=-1,sheet=null,timer,edit=null,busy=false,handle=null,lastHash=location.hash
-const repo='https://github.com/galuome/galuome-design-playbook'
+const repo='https://github.com/galuome/gd-playbook'
 const readOnly=location.protocol!=='file:'
 const direct=location.protocol==='file:'&&typeof showOpenFilePicker==='function'
 Object.assign(paths,{download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',undo:'M9 5 4 10l5 5M4 10h10q7 0 6 6t-5 4',redo:'M15 5l5 5-5 5m5-5H10q-7 0-6 6t5 4',bold:'M6 4h7a4 4 0 0 1 0 8H6zM6 12h8a4 4 0 0 1 0 8H6z',italic:'M11 4h8M5 20h8M15 4 9 20',underline:'M6 3v7a6 6 0 0 0 12 0V3M4 21h16',ordered:'M9 5h12M9 12h12M9 19h12M3 4l1-1v5M3 15q2-2 2 0l-2 4h2',clean:'M4 5h16M12 5l-4 14M15 14l6 6m0-6-6 6'})
