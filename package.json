@@ -1,0 +1,14 @@
+{
+  "name": "studio-playbook",
+  "version": "4.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs --check",
+    "import": "node scripts/import.mjs"
+  }
+}
